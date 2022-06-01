@@ -4,7 +4,7 @@ We would like to find a default DB that is our go-to option when setting up a ne
 
 ## Selection process
 
-### What is important?
+### Needs (What is important?)
 
 - No-SQL
 - Long-term support
@@ -12,28 +12,27 @@ We would like to find a default DB that is our go-to option when setting up a ne
 - Support for hierarchies (documents in documents)
 - Easy to deploy yet capable of scaling (and cloud compatibility)
 
-### What is preferable
+### Wants (What is nice to have?)
 
 - Subscription to changes
 - Migrations (versioning) tooling
 
 ### Candidates
 
-- MongoDB
-- Apache Cassandra
-- Apache CouchDB
+- [MongoDB](https://www.mongodb.com/)
+- [Apache Cassandra](https://cassandra.apache.org/_/index.html)
+- [Apache CouchDB](https://couchdb.apache.org/)
 
 ## MongoDB
 
-Web: https://www.mongodb.com/
 Docs: https://www.mongodb.com/docs/
+
+MongoDB is open source, supports several platforms/languages and can easily be run on a laptop using docker. MongoDB can be run at scale and there are cloud-native options available in AWS, Azure and Google Cloud.
 
 ## Apache Cassandra
 
-Web: https://cassandra.apache.org/_/index.html
 Docs: https://cassandra.apache.org/doc/latest/
 
 ## Apache CouchDB
 
-Web: https://couchdb.apache.org/
 Docs: https://docs.couchdb.org/en/stable/
