@@ -1,6 +1,6 @@
 # Default DB
 
-We would like to find a default DB that is our go-to option when setting up a new project.
+We would like to find a default database that is our go-to option when setting up a new project. While we are in the process of selecting the right db for us this page holds a summary of the pros and cons of the different options.
 
 ## Selection process
 
