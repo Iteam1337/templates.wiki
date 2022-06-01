@@ -32,7 +32,7 @@ We would like to find a default DB that is our go-to option when setting up a ne
 
 ## MongoDB
 
-**Good**
+**Pros**
 
 - Easy to use
 - Developer friendly
@@ -46,10 +46,18 @@ We would like to find a default DB that is our go-to option when setting up a ne
 
 ## Apache Cassandra
 
-**Good**
+**Pros**
 
 - Fault-tolerant
 - Scalable
 - Managed in AWS, GC
 
 ## Apache CouchDB
+
+**Pros**
+
+- HTTP REST API
+
+**Cons**
+
+- Write operations do not lock db; conflicts need to be handed in the application code
