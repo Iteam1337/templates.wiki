@@ -17,7 +17,14 @@ We would like to find a default DB that is our go-to option when setting up a ne
 - Subscription to changes
 - Migrations (versioning) tooling
 
-### Candidates
+### TODO
+
+- Compare costs when self-hosting
+- Compare costs in managed cloud
+- Compare drivers/platform/language support
+- Compare versioning/migration tools
+
+## Candidates
 
 - [MongoDB](https://www.mongodb.com/)
 - [Apache Cassandra](https://cassandra.apache.org/_/index.html)
@@ -25,14 +32,24 @@ We would like to find a default DB that is our go-to option when setting up a ne
 
 ## MongoDB
 
-Docs: https://www.mongodb.com/docs/
+**Good**
 
-MongoDB is open source, supports several platforms/languages and can easily be run on a laptop using docker. MongoDB can be run at scale and there are cloud-native options available in AWS, Azure and Google Cloud.
+- Easy to use
+- Developer friendly
+- Simple
+- Scalable
+- Managed in AWS, Azure, GC
+
+### TODO
+
+- Test change streams
 
 ## Apache Cassandra
 
-Docs: https://cassandra.apache.org/doc/latest/
+**Good**
+
+- Fault-tolerant
+- Scalable
+- Managed in AWS, GC
 
 ## Apache CouchDB
-
-Docs: https://docs.couchdb.org/en/stable/
