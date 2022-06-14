@@ -46,11 +46,20 @@ We would like to find a default database that is our go-to option when setting u
 
 ## Apache Cassandra
 
+Cassandra is new to me and my first impression is that it feels a lot like working with a traditional SQL database, like mysql or postgres. Getting started was rather straightforward. It is a good sign that cassandra is easy to run inside docker on my laptop and is available as a managed database in all major clouds as well.
+
 **Pros**
 
+- Very straightforward if you are familiar with SQL
+- Straightforward docker deployment
+- Has several managed hosting options
 - Fault-tolerant
 - Scalable
-- Managed in AWS, GC
+
+**Cons**
+
+- A bit of a learning curve if you are unfamiliar with SQL
+- You need to create a keyspace before you can store data
 
 ## Apache CouchDB
 
