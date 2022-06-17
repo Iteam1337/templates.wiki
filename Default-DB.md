@@ -10,8 +10,8 @@ We would like to find a default database that is our go-to option when setting u
 
 ## Todo
 
-- [ ] Compare Developer Experience
-- [ ] Compare Query API or DSL
+- [x] Compare Developer Experience
+- [x] Compare Query API or DSL
 - [ ] Compare Support for hierarchies (documents in documents, etc)
 - [ ] Compare Platform and language support (besides JS/TS)
 - [ ] Compare Deployment options
