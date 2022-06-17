@@ -1,4 +1,12 @@
-# MongoDB
+# mongoDB
+
+## Developer Experience
+
+I find mongoDB to be one of the easiest databases to work with. There is great documentation and mongo is old enough for there to be plenty of articles on places like stackoverflow in case you bump into specific issues.
+
+mongoDB is very simple to get started with, once you run the docker image you can connect to it and start using it. You can put off most of the configuration until later.
+
+All this simplicity does have a cost however because you are never forced to stop and make any decisions. If the size, complexity or usage of your application grows too fast you may realize too late that you need some in-depth knowlegde about mongoDB to maintain performance.
 
 ### Query API or DSL
 
@@ -20,7 +28,7 @@ Easy to run their docker image locally. Managed cloud deployment options.
 
 ### Serialisation support (JSON, others?)
 
-// TODO
+mongoDB stores data in BSON (Binary JSON). Working with javascript objects is straightforward, it just works. mongoDB also supports mapping C# classes, which requires a few lines of code but is also rather straightforward and similar to working with a typical ORM in .NET.
 
 ### Developer experience
 
