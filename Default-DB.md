@@ -13,9 +13,9 @@ We would like to find a default database that is our go-to option when setting u
 - [x] Compare Developer Experience
 - [x] Compare Query API or DSL
 - [x] Compare Support for hierarchies (documents in documents, etc)
-- [ ] Compare Platform and language support (besides JS/TS)
+- [x] Compare Platform and language support (besides JS/TS)
 - [ ] Compare Deployment options
-- [ ] Compare Serialisation support (JSON, others?)
+- [x] Compare Serialisation support (JSON, others?)
 - [ ] Compare costs when self-hosting
 - [ ] Compare costs in managed cloud
 - [ ] Compare versioning/migration tools
