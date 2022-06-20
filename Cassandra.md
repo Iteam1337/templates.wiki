@@ -31,6 +31,7 @@ Supports class serialization in C# for example.
 - Very straightforward if you are familiar with SQL
 - Straightforward docker deployment
 - Has several managed hosting options
+- Lots of SDKs
 - Fault-tolerant
 - Scalable
 
