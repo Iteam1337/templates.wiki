@@ -12,7 +12,7 @@ We would like to find a default database that is our go-to option when setting u
 
 - [x] Compare Developer Experience
 - [x] Compare Query API or DSL
-- [ ] Compare Support for hierarchies (documents in documents, etc)
+- [x] Compare Support for hierarchies (documents in documents, etc)
 - [ ] Compare Platform and language support (besides JS/TS)
 - [ ] Compare Deployment options
 - [ ] Compare Serialisation support (JSON, others?)
