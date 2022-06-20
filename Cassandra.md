@@ -24,7 +24,7 @@ Easy to run their docker image locally. Extensive clustering capability with fau
 
 ## Serialisation support (JSON, others?)
 
-// TODO
+Supports class serialization in C# for example.
 
 ## Pros
 
