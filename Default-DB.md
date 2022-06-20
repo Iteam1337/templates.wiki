@@ -18,7 +18,7 @@ Use managed databases for production; self-host lab/testing clusters for fun and
 - [x] Compare Query API or DSL
 - [x] Compare Support for hierarchies (documents in documents, etc)
 - [x] Compare Platform and language support (besides JS/TS)
-- [ ] Compare Deployment options
+- [x] Compare Deployment options
 - [x] Compare Serialisation support (JSON, others?)
 - [ ] Compare costs when self-hosting
 - [ ] Compare costs in managed cloud
