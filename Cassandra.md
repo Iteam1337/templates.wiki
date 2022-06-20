@@ -10,7 +10,9 @@ Cassandra uses its own query language called CQL. As data is stored in tables wi
 
 ## Support for hierarchies (documents in documents, etc)
 
-// TODO
+Yes and no. It seems fully possible to treat Cassandra as a traditional, normalized database. When I read about data modeling in Cassandra however the recommendation seems to be to model your data from how it is to be read (or written).
+
+Read more: https://www.datastax.com/blog/basic-rules-cassandra-data-modeling
 
 ## Platform and language support (besides JS/TS)
 
