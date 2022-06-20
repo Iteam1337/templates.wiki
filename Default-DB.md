@@ -2,6 +2,10 @@
 
 We would like to find a default database that is our go-to option when setting up a new project. While we are in the process of selecting the right db for us this page holds a summary of the pros and cons of the different options.
 
+## Strategy
+
+Use managed databases for production; self-host lab/testing clusters for fun and learning. Avoid sticking to a single db or type just because but use the right tool for the right type of project.
+
 ## Candidates
 
 - [Cassandra](https://github.com/Iteam1337/templates/wiki/Cassandra)
