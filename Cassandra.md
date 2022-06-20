@@ -16,7 +16,7 @@ Read more: https://www.datastax.com/blog/basic-rules-cassandra-data-modeling
 
 ## Platform and language support (besides JS/TS)
 
-// TODO
+There's a [bunch of drivers](https://cassandra.apache.org/doc/latest/cassandra/getting_started/drivers.html).
 
 ## Deployment options
 
