@@ -20,7 +20,7 @@ There are SDKs for all the major languages as well as mobile SDKs and connectors
 
 ## Deployment options
 
-// TODO
+Available as docker image for self-hosting and managed service in the cloud.
 
 ## Serialisation support (JSON, others?)
 
