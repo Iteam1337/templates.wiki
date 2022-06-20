@@ -31,8 +31,10 @@ Available as docker image for self-hosting and managed service in the cloud.
 ## Pros
 
 - Docker image has a web UI for administration
+- Managed service available
 - Many SDKs and connectors/drivers
 
 ## Cons
 
-- Needs a few clicks in the web UI before you can start using it
+- Needs a few clicks in the web UI before you can start using it locally
+- A bit of a learning curve to get started with
