@@ -4,7 +4,7 @@ We would like to find a default database that is our go-to option when setting u
 
 ## Strategy
 
-Use managed databases for production; self-host lab/testing clusters for fun and learning. Avoid sticking to a single db or type just because and use the right tool for the right type of project.
+Use managed databases for production; self-host lab/testing clusters for fun and learning. Avoid sticking to a single db or type just because and use the right tool for the right type of project. When unsure, start simple and be open to change.
 
 ## Candidates
 
